@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Mirac 👋
 
-<!--
-**mirac-bayraktar/mirac-bayraktar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical engineer working in telecom field operations. I build Python tools that remove manual paperwork: **Excel → PDF forms, document and invoice data extraction, field-report automation and small desktop apps**, with AI (Claude / OpenAI APIs) where it actually helps.
 
-Here are some ideas to get you started:
+I manage field crews myself, so I automate the documents I fill in every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projects
+
+| Project | What it does |
+|---|---|
+| [excel-to-pdf-forms](https://github.com/mirac-bayraktar/excel-to-pdf-forms) | Fills any PDF form (fillable or scanned) from every spreadsheet row, with folio numbering, validation and an Excel index |
+| [ai-invoice-extractor](https://github.com/mirac-bayraktar/ai-invoice-extractor) | Invoices, scans and phone photos → validated Excel. Free rules first, Claude only when needed |
+| [whatsapp-field-reports](https://github.com/mirac-bayraktar/whatsapp-field-reports) | WhatsApp group export → daily PDF field report with job status, issues and a photo log |
+| [warehouse-stock-tracker-pyqt5](https://github.com/mirac-bayraktar/warehouse-stock-tracker-pyqt5) | Desktop app (PyQt5 + SQLite) that tracks cable reels and materials for a telecom subcontractor's warehouse |
+
+#### Tools
+
+Python · pandas · openpyxl · pypdf · ReportLab · pdfplumber · PyQt5 · SQLite · Claude & OpenAI APIs · Excel · Google Sheets
+
+#### Work with me
+
+[Upwork](https://www.upwork.com/freelancers/miracautomation) · [LinkedIn](https://www.linkedin.com/in/mira%C3%A7-bayraktar-6b8202253/)
