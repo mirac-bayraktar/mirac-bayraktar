@@ -12,10 +12,11 @@ I manage field crews myself, so I automate the documents I fill in every day.
 | [ai-invoice-extractor](https://github.com/mirac-bayraktar/ai-invoice-extractor) | Invoices, scans and phone photos → validated Excel. Free rules first, Claude only when needed |
 | [whatsapp-field-reports](https://github.com/mirac-bayraktar/whatsapp-field-reports) | WhatsApp group export → daily PDF field report with job status, issues and a photo log |
 | [warehouse-stock-tracker-pyqt5](https://github.com/mirac-bayraktar/warehouse-stock-tracker-pyqt5) | Desktop app (PyQt5 + SQLite) that tracks cable reels and materials for a telecom subcontractor's warehouse |
+| [excel-vba-data-consolidation](https://github.com/mirac-bayraktar/excel-vba-data-consolidation) | Excel VBA tool that merges 3-8 files in different layouts into one master file, with a data-quality report |
 
 #### Tools
 
-Python · pandas · openpyxl · pypdf · ReportLab · pdfplumber · PyQt5 · SQLite · Claude & OpenAI APIs · Excel · Google Sheets
+Python · pandas · openpyxl · pypdf · ReportLab · pdfplumber · PyQt5 · SQLite · Claude & OpenAI APIs · Excel VBA · Google Sheets
 
 #### Work with me
 
